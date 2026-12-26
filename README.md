@@ -1,5 +1,7 @@
 # PostCSS Unwrap @media
 
+> **This package is no longer maintained.** It won't receive fixes, including security fixes.
+
 [![Build Status](https://travis-ci.org/mistakster/postcss-unwrap-at-media.svg?branch=master)](https://travis-ci.org/mistakster/postcss-unwrap-at-media)
 
 [PostCSS] plugin to unwrap @media rules to make styles IE8 (and older) friendly.
